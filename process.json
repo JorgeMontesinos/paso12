@@ -1,0 +1,13 @@
+{
+  "apps" : [{
+    "name"        : "app01",
+    "script"      : "./app.js",
+    "instances": 1,
+    "env": {
+      "PORT": "5600"
+    },
+    "env_production" : {
+       "NODE_ENV": "production"
+    }
+  }]
+}
